@@ -1,0 +1,31 @@
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Public dataset files (download per data/README.md)
+data/*.csv
+data/*.xlsx
+!data/README.md
+
+# Build / temp
+*.log
+*.tmp
+*.bak
+
+# Model artifacts (regenerable)
+*.pkl
+*.joblib
